@@ -1,0 +1,11 @@
+{
+  "android": {
+    "release": {
+      "keystore": "my-release-key.keystore",
+      "storePassword": "webos54321",
+      "alias": "my-key-alias",
+      "password": "webos54321",
+      "keystoreType": ""
+    }
+  }
+}
